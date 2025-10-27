@@ -13,6 +13,12 @@ return new class extends Migration
     {
         Schema::create('toys', function (Blueprint $table) {
             $table->id();
+            $table->string('name');
+            $table->string('age_group');
+            $table->string('category');
+            $table->decimal('price', 10, 2);
+            $table->string('image');
+            $table->text('description');
             $table->timestamps();
         });
     }
