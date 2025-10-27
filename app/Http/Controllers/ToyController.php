@@ -15,6 +15,7 @@ class ToyController extends Controller
     public function show($id)
     {
         $toy = Toy::findOrFail($id);
-        return view('detail', compact('toy'));
+        $relatedToys = Toy::where('id', '!=', $id)->take(4)->get(); // 4 produk lain
+        return view('detail', compact('toy', 'relatedToys'));
     }
 }
