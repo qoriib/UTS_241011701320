@@ -3,15 +3,12 @@
 @section('title', $toy->name)
 
 @section('content')
-<!-- 🔹 Breadcrumb -->
 <nav aria-label="breadcrumb" class="mb-4">
   <ol class="breadcrumb bg-white p-3 shadow-sm rounded">
     <li class="breadcrumb-item"><a href="{{ route('toys.index') }}" class="text-decoration-none text-primary">Beranda</a></li>
     <li class="breadcrumb-item active" aria-current="page">{{ $toy->name }}</li>
   </ol>
 </nav>
-
-<!-- 🔹 Detail Produk -->
 <div class="card shadow-lg border-0 mb-5">
   <div class="row g-0">
     <div class="col-md-5">
@@ -43,8 +40,6 @@
     </div>
   </div>
 </div>
-
-<!-- 🔹 Section Rekomendasi -->
 <section class="mt-5">
   <h4 class="fw-bold mb-3">Rekomendasi Lainnya</h4>
   <div class="row">

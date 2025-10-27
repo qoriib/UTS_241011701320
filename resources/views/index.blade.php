@@ -3,13 +3,10 @@
 @section('title', 'Daftar Mainan Anak')
 
 @section('content')
-<!-- 🔹 Bagian Judul & Deskripsi -->
 <section id="produk" class="text-center mb-5">
   <h2 class="fw-bold">Koleksi Mainan Terbaru</h2>
   <p class="text-muted">Temukan berbagai mainan edukatif dan kreatif yang disukai anak-anak.</p>
 </section>
-
-<!-- 🔹 Grid Produk -->
 <div class="row">
   @foreach($toys as $toy)
     <div class="col-md-4 mb-4">
@@ -33,8 +30,6 @@
     </div>
   @endforeach
 </div>
-
-<!-- 🔹 Bagian Tentang -->
 <section id="tentang" class="mt-5 py-5 bg-light rounded-4 text-center shadow-sm">
   <h3 class="fw-bold mb-3">Tentang Kami</h3>
   <p class="text-muted mb-0 mx-auto" style="max-width: 700px;">
